@@ -1,0 +1,6 @@
+{
+  "name": "Red Mesa: 1899",
+  "description": "A 3D open-world western action game featuring horseback exploration, Dead Eye slow-motion gunfights, bounty contracts, and a golden-hour frontier town.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
